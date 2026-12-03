@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111f,100:0891b2&height=210&section=header&text=VIVEKG%20NAIR&fontSize=48&fontColor=67e8f9&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Graduate&descAlignY=60&descSize=17" alt="Vivek Nair" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111f,100:0891b2&height=210&section=header&text=VIVEK%20G%20NAIR&fontSize=48&fontColor=67e8f9&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Graduate&descAlignY=60&descSize=17" alt="Vivek Nair" />
   <a href="https://github.com/VIVEK-NAIR2003"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Aspiring+Cloud+Engineer;Infrastructure+%26+DevOps+Enthusiast;Exploring+Networking+and+Automation;Build.+Learn.+Automate.+Repeat." alt="Career interests" /></a>
 </div>
 
