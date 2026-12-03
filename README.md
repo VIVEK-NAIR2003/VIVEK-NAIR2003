@@ -82,5 +82,12 @@ Academic project focused on network traffic monitoring and packet analysis. It r
   <br/><br/>
   <code>Build. Learn. Automate. Repeat.</code>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111f,100:0891b2&height=100&section=footer" alt="" />
+  
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/VIVEK-NAIR2003/VIVEK-NAIR2003/output/github-snake.svg" alt="Contribution Snake" />
+</div>
+
 </div>
 
