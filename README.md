@@ -60,8 +60,8 @@ Academic project focused on network traffic monitoring and packet analysis. It r
 ## `> git stats`
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=VIVEK-NAIR2003&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee" alt="GitHub statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIVEK-NAIR2003&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Repository language statistics" />
+    <img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
+  <img width="49%" src="./profile/top-langs.svg" alt="Repository language statistics"/>statistics" />
   <br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=VIVEK-NAIR2003&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="Contribution streak" />
  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VIVEK-NAIR2003&bg_color=0d1117&color=22d3ee&line=22d3ee&point=ffffff&area=true&area_color=0891b2&hide_border=true" alt="Contribution Activity Graph"/> />
