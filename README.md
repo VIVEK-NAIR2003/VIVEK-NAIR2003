@@ -64,7 +64,7 @@ Academic project focused on network traffic monitoring and packet analysis. It r
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIVEK-NAIR2003&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Repository language statistics" />
   <br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=VIVEK-NAIR2003&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="Contribution streak" />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=VIVEK-NAIR2003&bg_color=0d1117&color=67e8f9&line=22d3ee&point=ffffff&hide_border=true&area=true" alt="Contribution activity graph" />
+ <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VIVEK-NAIR2003&bg_color=0d1117&color=22d3ee&line=22d3ee&point=ffffff&area=true&area_color=0891b2&hide_border=true" alt="Contribution Activity Graph"/> />
 </div>
 
 <!-- After the snake workflow succeeds, remove the comment markers around the following section.
